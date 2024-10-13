@@ -66,14 +66,14 @@ Select an included workbench and click on the left arrow, to exclude the workben
 <img src="https://github.com/user-attachments/assets/4844f290-4ca3-4a68-8041-f99656cb0990" height="500">
 
 You can create your own custom panels based on one or more toolbars. This can be useful when a workbench has a few very short toolbars or when a toolbar has a really long name.  
-Panels are workbench specific. It is not possible to mix toolbars from different workbenches into one panel.  
+Panels are workbench specific. It is not possible to mix toolbars from different workbenches into one panel.
 However, custom made toolbars are included. So you can create a custom toolbar with the normal FreeCAD toolbar UI. This toolbar is then also included in the ribbon as a panel.  
   
 <ins>Create a custom panel</ins>  
 To create a custom panel, take the following steps:
 1. In the top dropdown select "new". The left and right list will be cleared.
 1. Select a workbench in the second dropdown. On the left the toolbars of this workbench well be shown.
-1. No select one or more toolbars and click on the arrow pointing to the right. On the right all the commands of these toolbar will be shown.
+1. Now select one or more toolbars and click on the arrow pointing to the right. On the right all the commands of these toolbar will be shown.
 1. On the right you can select a command and use the up/down arrows to change the position of the command. (This can also be done in the Ribbon design tab)
 1. In the input box, enter a name for your panel. Click on the "add" button to add your custom panel.
 The toolbars which are replaced by this custom toolbar will not be used by the ribbon.
