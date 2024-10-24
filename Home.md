@@ -4,7 +4,7 @@ An Ribbon for FreeCAD, based on the PyQtRibbon library (https://github.com/haiil
 
 ![](https://github.com/APEbbers/FreeCAD-Ribbon/blob/main/Resources/Images/Screenshot.png)
 
-![](https://github.com/APEbbers/FreeCAD-Ribbon/blob/Develop/Resources/Images/Screenshot_DarkModel.png)
+![](https://github.com/APEbbers/FreeCAD-Ribbon/blob/main/Resources/Images/Screenshot_DarkModel.png)
 
   
 Current developers are:
