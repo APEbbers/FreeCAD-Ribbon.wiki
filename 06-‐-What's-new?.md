@@ -15,7 +15,9 @@
   - Scrollbuttons
   - Applicationbutton
   - Button border colors
+- "Help Ribbon" button added to the application menu
 - "What's new?" button added to the application menu
+- "About" button now launches a dialog with the license
 
 ### Fixes:
 - Fixed issue where the overlay toggle function in FreeCAD 1.0 causes the ribbon to dissapear
