@@ -1,9 +1,10 @@
 ## Version v1.4.x:
 
 ### New features and improvements:
+- Global toolbars are now imported as panels as default
 - SearchBar add-on is implemented in the right toolbar. (Requires the SearchBar add-on to be installed)
-- New panel for tools
-- New view panel
+- New panel for tools (TODO)
+- New view panel (TODO)
 - Improved scroll function for tabbar
 - The scroll speed can be adjusted for both the tabbar and ribbon
 - the amount of scroll per click can be adjusted for the scroll buttons of the ribbon.
