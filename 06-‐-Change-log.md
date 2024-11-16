@@ -5,12 +5,15 @@
 - New panel for tools
 - New view panel
 - Improved scroll function for tabbar
+- The scroll speed can be adjusted for both the tabbar and ribbon
+- the amount of scroll per click can be adjusted for the scroll buttons of the ribbon.
 
 ### UI changes:
 - New design for application button
 - New icons added for scroll buttons and overflow menus
 - Icon sizes for quickaccess toolbar, tabbar, right toolbar and application button can now be set independently
 - Tabbar tabs can be set with or without icons
+- The button size for the large buttons can now also be set, like with small and medium buttons
 - Custom icons and colors can be set for: _(TODO)_
   - Scrollbuttons
   - Applicationbutton
