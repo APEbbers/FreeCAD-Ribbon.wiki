@@ -2,9 +2,10 @@
 
 ### New features and improvements:
 - Global toolbars are now imported as panels as default
+- Toolbars can now be placed in the statusbar
 - SearchBar add-on is implemented in the right toolbar. (Requires the SearchBar add-on to be installed)
-- New panel for tools (TODO)
-- New view panel (TODO)
+- New panel for tools
+- New view panel
 - Improved scroll function for tabbar
 - The scroll speed can be adjusted for both the tabbar and ribbon
 - the amount of scroll per click can be adjusted for the scroll buttons of the ribbon.
