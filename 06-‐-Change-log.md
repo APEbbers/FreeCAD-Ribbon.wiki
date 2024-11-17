@@ -24,6 +24,14 @@
 - "What's new?" button added to the application menu
 - "About" button now launches a dialog with the license
 
+### Scripts:
+- "CreateDefaultRibbonStructure.py" is improved. At the top of the file users can now:
+  - disable customization import
+  - Set the size for every first icon in each panel
+  - set the size for all other icons in each panel
+- "OrderPanels.py" is added to sort specific toolbars for all workbenches
+- "SetIconSize_ToolbarSpecific.py" is added to set the icon size for commands in specific panels
+
 ### Fixes:
 - Fixed issue where the overlay toggle function in FreeCAD 1.0 causes the ribbon to dissapear
 - Fixed issue where font color for tabs was not according FreeCAD theme
