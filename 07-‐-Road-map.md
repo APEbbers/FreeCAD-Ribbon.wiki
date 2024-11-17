@@ -1,0 +1,26 @@
+## Short term
+### Version 1.5.x
+- Add option to create panels from commands instead of toolbars
+- Add option to create dropdown menus
+
+### Version 1.4.x (Up coming)
+- Fix issue with overlays causing the ribbon to disapear in FC 1.0
+- Fix issue where buttons are transparant in FC 0.21
+- Fix issue where toolbars and tabbar are not sizing correctly
+- Support global toolbars in both ribbon and design menu. (now only design menu)
+- Implement the SearchBar add-on
+- Add tools panel
+- Improve scroll functions
+- Make the application button better to identity
+- Add customization options
+  - Custom Icons
+  - Custom colors
+  - Icon sizes for all types
+  - Include a size setting for large icons
+- Make the existing of the Wiki page more clear
+
+## Long term
+### v2.x
+- Implement drag and drop function
+- Implement customization by context menus
+- Move the wiki content to FreeCAD help
