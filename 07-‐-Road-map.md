@@ -2,12 +2,14 @@
 ### Version 1.5.x
 - Add option to create panels from commands instead of toolbars
 - Add option to create dropdown menus
+- Implement serialize function from SearchBar add-on to speedup loading time for Design menu
 
 ### Version 1.4.x (Up coming)
-- Fix issue with overlays causing the ribbon to disapear in FC 1.0
+- Fix issue with overlays causing the ribbon to disappear in FC 1.0
 - Fix issue where buttons are transparant in FC 0.21
 - Fix issue where toolbars and tabbar are not sizing correctly
 - Support global toolbars in both ribbon and design menu. (now only design menu)
+- Allow toolbars to be placed in the status bar
 - Implement the SearchBar add-on
 - Add tools panel
 - Improve scroll functions
@@ -24,3 +26,4 @@
 - Implement drag and drop function
 - Implement customization by context menus
 - Move the wiki content to FreeCAD help
+- Optimize PyQtRibbon package to allow only icons for tabs
