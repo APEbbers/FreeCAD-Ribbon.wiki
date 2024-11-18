@@ -2,13 +2,16 @@
 
 ### New features and improvements:
 - Global toolbars are now imported as panels as default
-- Toolbars can now be placed in the statusbar
+- Toolbars can now be placed in the statusbar. For example the "individual views toolbar"
 - SearchBar add-on is implemented in the right toolbar. (Requires the SearchBar add-on to be installed)
-- New panel for tools
-- New view panel
+- New panel for tools like measurement, selection, etc.
+- New view panel.
+- Besides the new view panel, under preferences you can select the standard "view" panel or  
+  "individual views" panel as preferred view panel
 - Improved scroll function for tabbar
 - The scroll speed can be adjusted for both the tabbar and ribbon
-- the amount of scroll per click can be adjusted for the scroll buttons of the ribbon.
+- The amount of scroll per click can be adjusted for the scroll buttons of the ribbon.
+- The preferences dialog has now a reset button.
 
 ### UI changes:
 - New design for application button
