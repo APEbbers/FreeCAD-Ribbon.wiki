@@ -29,4 +29,3 @@
 - Move the wiki content to FreeCAD help
 - Optimize PyQtRibbon package to: 
   - allow only icons for tabs
-  - allow more columns
