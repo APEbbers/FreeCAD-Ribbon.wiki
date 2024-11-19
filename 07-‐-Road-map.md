@@ -4,6 +4,10 @@
 - Add option to create dropdown menus
 - Add a section that runs the scripts with settings from the design menu
 - Implement serialize function from SearchBar add-on to speedup loading time for Design menu
+- Adde option to set custom icons and colors for:
+  - Scrollbuttons
+  - Applicationbutton
+  - Button border colors
 
 ### Version 1.4.x (Up coming)
 - Fix issue with overlays causing the ribbon to disappear in FC 1.0
