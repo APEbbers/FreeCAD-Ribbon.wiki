@@ -19,6 +19,8 @@
 - Icon sizes for quickaccess toolbar, tabbar, right toolbar and application button can now be set independently
 - Tabbar tabs can be set with or without icons
 - The button size for the large buttons can now also be set, like with small and medium buttons
+- vertical spacing between buttons is reduces. (v1.4.5.3)
+- Ribbon height is no longer fixed but is determined by icon size. (v1.4.5.3)
 - "Help Ribbon" button added to the application menu
 - "What's new?" button added to the application menu
 - "About" button now launches a dialog with the license
