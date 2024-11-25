@@ -3,7 +3,7 @@
 - Add option to create panels from commands instead of toolbars
 - Add option to create dropdown menus
 - Add a section that runs the scripts with settings from the design menu
-- Implement serialize function from SearchBar add-on to speedup loading time for Design menu
+- Implement serialize function from SearchBar add-on to speedup loading time for Design menu (Done)
 - Add an option to set custom icons and colors for:
   - Scrollbuttons
   - Applicationbutton
