@@ -3,17 +3,17 @@
 - Add option to create panels from commands instead of toolbars
 - Add option to create dropdown menus
 - Add a section that runs the scripts with settings from the design menu
-- Implement serialize function from SearchBar add-on to speedup loading time for Design menu (Done)
+- Implement serialize function from SearchBar add-on to speedup loading time for Design menu _(Done)_
 - Add an option to set custom icons and colors for:
   - Scrollbuttons
   - Applicationbutton
   - Button border colors
 
-### Version 1.4.x (current)
+### Version 1.4.x _(current)_
 - Fix issue with overlays causing the ribbon to disappear in FC 1.0
 - Fix issue where buttons are transparant in FC 0.21
 - Fix issue where toolbars and tabbar are not sizing correctly
-- Support global toolbars in both ribbon and design menu. (now only design menu)
+- Support global toolbars in both ribbon and design menu. (previously only design menu)
 - Allow toolbars to be placed in the status bar
 - Implement the SearchBar add-on
 - Add tools panel
