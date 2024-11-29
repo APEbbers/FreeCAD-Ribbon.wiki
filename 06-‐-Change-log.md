@@ -1,6 +1,7 @@
 ## Version v1.4.x:
 
 ### New features and improvements:
+- After an overlay toggle, just restarting FreeCAD restores the ribbon
 - Global toolbars are now imported as panels as default
 - Toolbars can now be placed in the statusbar. For example the "individual views toolbar"
 - SearchBar add-on is implemented in the right toolbar. (Requires the SearchBar add-on to be installed)
