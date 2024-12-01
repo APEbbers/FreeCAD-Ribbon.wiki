@@ -12,6 +12,12 @@ The order of the ribbon tab bar is determined by the order of workbench as they 
 
 <ins>The ribbon panes</ins>  
 Ribbon panels are based on the FreeCAD toolbars including custom toolbars created for specific workbenches.
+The panels can have small, medium and large buttons. The panels are divided in rows. The number of rows per button size are:  
+* small buttons are divided over 3 rows
+* Medium buttons are divided over 2 rows
+* large buttons are divided over 1 row (whole panel)  
+![image](https://github.com/user-attachments/assets/ed782737-c78a-4669-abea-00047cab6b6d)
+
 
 <ins>The application menu</ins>  
 <img src="https://github.com/user-attachments/assets/5f752e07-b83c-4dbb-bdd6-2b7f5f36a664" height="500">  
