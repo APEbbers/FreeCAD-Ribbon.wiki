@@ -5,7 +5,8 @@
   - Applicationbutton
   - Button border colors
 - Add shortcut key to application button
--
+- Look into option to disable panel titles (decision needed)
+
 ### Version 1.5.x
 - Add option to create panels from commands instead of toolbars
 - Add option to create dropdown menus
