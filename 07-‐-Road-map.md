@@ -6,6 +6,7 @@
   - Button border colors
 - Add shortcut key to application button
 - Look into option to disable panel titles (decision needed)
+- Look into text on two rows for large buttons
 
 ### Version 1.5.x
 - Add option to create panels from commands instead of toolbars
