@@ -12,6 +12,7 @@
 - Add option to create panels from commands instead of toolbars
 - Add option to create dropdown menus
 - Add a section that implement the functions from scripts with in the design menu _(Done)_
+- Add custom Overlay function to exclude the ribbon from Overlay _(Done)_
 - Implement serialize function from SearchBar add-on to speedup loading time for Design menu _(Done)_
 - Shorten panel labels by removing workbench names _(Done)_
 
