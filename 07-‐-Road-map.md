@@ -1,13 +1,17 @@
 ## Short term
+### Version 1.6.x
+- Add an option to set custom icons and colors for:
+  - Scrollbuttons
+  - Applicationbutton
+  - Button border colors
+- Add shortcut key to application button
+-
 ### Version 1.5.x
 - Add option to create panels from commands instead of toolbars
 - Add option to create dropdown menus
 - Add a section that implement the functions from scripts with in the design menu _(Done)_
 - Implement serialize function from SearchBar add-on to speedup loading time for Design menu _(Done)_
-- Add an option to set custom icons and colors for:
-  - Scrollbuttons
-  - Applicationbutton
-  - Button border colors
+- Shorten panel labels by removing workbench names _(Done)_
 
 ### Version 1.4.x _(current)_
 - Fix issue with overlays causing the ribbon to disappear in FC 1.0
