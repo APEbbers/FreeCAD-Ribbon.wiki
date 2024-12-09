@@ -1,6 +1,7 @@
 ## Version v1.4.x:
 
 ### New features and improvements:
+- MacOS is now supported (from version 1.4.16 onwards)
 - After an overlay toggle, just restarting FreeCAD restores the ribbon
 - Global toolbars are now imported as panels as default
 - Toolbars can now be placed in the statusbar. For example the "individual views toolbar"
