@@ -13,7 +13,7 @@
   - Ribbon layout
   - Custom panels
   - Dropdown buttons
-- Add option to create panels from commands instead of toolbars
+- Add option to create panels from commands instead of toolbars _(Done)_
 - Add option to create dropdown butons _(Done)_
 - Add a section that implement the functions from scripts with in the design menu _(Done)_
 - Add custom Overlay function to exclude the ribbon from Overlay _(Done)_
