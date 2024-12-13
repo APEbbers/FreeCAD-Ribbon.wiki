@@ -5,6 +5,7 @@
   - Applicationbutton
   - Button border colors
 - Add shortcut key to application button
+- Add option to exclude buttons
 - Look into option to disable panel titles (decision needed)
 - Look into text on two rows for large buttons
 
