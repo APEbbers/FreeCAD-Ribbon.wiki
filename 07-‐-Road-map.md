@@ -10,9 +10,9 @@
 
 ### Version 1.5.x
 - Add import/export function for:
-  - Ribbon layout
-  - Custom panels
-  - Dropdown buttons
+  - Ribbon layout _(Done)_
+  - Custom panels _(Done)_
+  - Dropdown buttons _(Done)_
 - Add option to create panels from commands instead of toolbars _(Done)_
 - Add option to create dropdown butons _(Done)_
 - Add a section that implement the functions from scripts with in the design menu _(Done)_
