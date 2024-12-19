@@ -1,3 +1,25 @@
+## Version v1.5.x (upcoming):
+- New import/export functions for:
+  - Ribbon layout
+  - Custom panels
+  - Dropdown buttons
+- It is now possible to create new panels from commands. 
+  This makes it possible to combine functions from multiple workbenches.
+- It is now possible to create your own dropdown buttons which can be used for the quick access toolbar and the new panels.
+  These panels can be created for a specific workbench or globally.
+- It is now possible to set the button size to small, medium and large for:
+  - All workbenches
+  - Specific workbenches
+  - Specific toolbars
+- It is now possible to set the size for all buttons in a panel.
+- A new overlay function is created to exclude the ribbon. 
+  This solves issues with the ribbon being difficult to bring back after the overlay function was toggled
+- The icon data is now stored in a data file. This results in a faster loading time of the Layout menu. (After the first time generating the data file).
+- The titles of the panels are shortened by removing the workbench name from the panel title.
+- The spacing between buttons is reduced. This improves the overal look and feel of the ribbon.
+- The layout- and preference menu can now be stretched and after closing the size will be remembered for the next time.
+- Several bugfixes (e.g., the help buttons didn't always open the correct page)
+
 ## Version v1.4.x:
 
 ### New features and improvements:
