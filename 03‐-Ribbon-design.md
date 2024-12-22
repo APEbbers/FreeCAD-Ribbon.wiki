@@ -105,7 +105,42 @@ The panels which are replaced by this combined will not be used by the ribbon.
   
 <ins>remove a panel</ins>  
 You can remove a panel, by selecting it in the top dropdown and click on the "remove" button.
-
+  
+### Create dropdown buttons  
+<img src="https://github.com/user-attachments/assets/5e535cef-6b13-45c4-9565-6433e421df90" height="500">  
+  
+From version 1.5.0 onwards it is possible to create your own dropdown buttons.  
+The dropdown buttons can be used with the quickaccess toolbar and with the custom panels based on commands
+  
+<ins>Create a dropdown button</ins>  
+To create dropdown button, take the following steps:
+1. On the top right corner select "New". The list with commands for the dropdown command will be cleared.
+1. Select any command from the left list and click on the arrow pointing to the right. 
+   On the right all the commands for the dropdown button will be shown.
+1. Enter a name for the dropdown command in the field above the list with the commands
+1. Press "Create/update dropdown button". The dropdown button is now stored and added to every list with commands across the dialog.  
+  
+<ins>remove a dropdown button</ins>  
+You can remove a dropdown button, by selecting it in the top right dropdown and click on the "remove" button.
+  
+### Create new panels  
+<img src="https://github.com/user-attachments/assets/42d0a612-21db-49d1-a189-ea576f79f9ed" height="500">  
+  
+This is the second method to create a custom panel. This method is very similar to the first method. Only instead of adding panels, you can add a command from a list of commands. These panels can mix command from any workbench and can be used globally.
+  
+<ins>Combine panels</ins>  
+To create a panel, take the following steps:
+1. In the top dropdown select "new". The right list will be cleared.
+1. Select a workbench in the second dropdown. The panel will be added this workbench. 
+   If you select the global workbench, the panel will be added to all workbenches.
+1. Now select one or more commands and click on the arrow pointing to the right. On the right the commands will be shown.
+1. On the right you can select a command and use the up/down arrows to change the position of the command. 
+   (This can also be done in the Ribbon design tab)
+1. In the input box, enter a name for your panel. Click on the "add" button to add your panel.
+  
+<ins>remove a panel</ins>  
+You can remove a panel, by selecting it in the top dropdown and click on the "remove" button.
+  
 ### Ribbon design
 <img src="https://github.com/user-attachments/assets/771b8deb-b796-4583-924b-b0c419fe4862" height="500">  
 
