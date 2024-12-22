@@ -4,7 +4,7 @@ Please be aware that in order to get all the commands per toolbar and per workbe
 The dialog will modify the "RibbonStructure.json" file which is used to store the design of the ribbon UI.
   
 ### The UI
-<img src="https://github.com/user-attachments/assets/4f1586a4-6bd4-45eb-8e30-fb9b363610ab" height="500">
+<img src="https://github.com/user-attachments/assets/fc3b0be5-ad98-4e4e-ac11-13b9dd3fc8b9" height="500">
 
 The Ui is divided in 5 main sections:
 * The button to generate or update the data file
