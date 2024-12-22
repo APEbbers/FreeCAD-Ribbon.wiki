@@ -1,3 +1,4 @@
+### General settings
 <img src="https://github.com/user-attachments/assets/c958eaaa-a784-4102-9fa8-31f6dce82a39" height="500">  
 
 In the preference dialog of the Ribbon you can set a few general settings. These settings do not require all workbenches to be loaded.  
