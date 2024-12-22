@@ -4,14 +4,20 @@ Please be aware that in order to get all the commands per toolbar and per workbe
 The dialog will modify the "RibbonStructure.json" file which is used to store the design of the ribbon UI.
   
 ### The UI
-<img src="https://github.com/user-attachments/assets/d24867cc-6f9c-4794-83d9-c75759ae9992" height="500">
+<img src="https://github.com/user-attachments/assets/4f1586a4-6bd4-45eb-8e30-fb9b363610ab" height="500">
 
-The Ui is divided in 4 main sections:
+The Ui is divided in 5 main sections:
+* The button to generate or update the data file
 * The tab bar
 * Reset and restore buttons
 * Dialog buttons
 * Help button
   
+<ins>Create or update the data file</ins>  
+In previous versions of the FreeCAD Ribbon, every workbench had to be activated during opening of the Layout dialog. This resulted in a long loading time. Now the first time the Layout dialog is opened, a datafile is generated which stores all the information needed to show all the commands with their icons. With this datafile activating every workbench is no longer needed, which reduces the loading time of the dialog.
+  
+Press the reload button when an update is needed.
+
 <ins>Tab bar</ins>  
 With the tab bar you can select the different tabs
   
@@ -30,6 +36,26 @@ This is the same dialog used with the addon manager.
 <ins>Help button</ins>  
 This button opens the home page of this wiki in your default browser.
   
+### The initial setup
+<img src="https://github.com/user-attachments/assets/f371dc67-01a3-4e1f-8c3a-1d8f821794ce" height="500">
+  
+<ins>Import/Export functions</ins>  
+On the top left you find the functions to import and export the ribbon design file. This is the file "RibbonStructure.json". There are currently 5 functions:
+- Import an entire layout.
+- Export the current layout.
+- Import custom panels.
+- Import dropdown buttons
+The file from which the import is done, can be either a complete RibbonStructure.json file or a json file that contains only the data that needs to be added or updated.
+
+<ins>Set the default size of the buttons</ins>  
+You can set the button size for the buttons for:
+- Every workbench
+- Specific workbenches
+- Specific panels.
+The section in the middle is used to set the icon for the workbenches. Select any workbench or "All". On the top set the dropdown button to the desired size and press generate.
+
+On the right you can select any panel, select the desired size in the dropdown button and press generate.
+  
 ### The quick access toolbar
 <img src="https://github.com/user-attachments/assets/d2d67cb9-82e8-4558-9d97-affeeb2f76e6" height="500">
 
@@ -44,15 +70,15 @@ You can sort the commands on the quick access toolbar by select a command and cl
 <img src="https://github.com/user-attachments/assets/93560ef9-a105-43aa-b72b-37f871d4db8c" height="500">
 
 It is important to understand that all panels are based on FreeCAD toolbars. (Except for custom panels)
-This tab will show a list of toolbars which can be excluded from being used to create panels for the ribbon.
+This tab will show a list of panelss which can be excluded from being used for the ribbon.
 
 <ins>Filter area</ins>  
-The filter area can be used to shorten the list of toolbars. This can be helpful when searching for a command.  
+The filter area can be used to shorten the list of panelss. This can be helpful when searching for a command.  
 
 <ins>Exclude panels</ins>  
-You can exclude panels by selecting one or more toolbars from the list on the left.  
-Click on the right arrow, to exclude the selected toolbar(s).
-Select an excluded toolbar and click on the left arrow, to include the toolbar again.
+You can exclude panels by selecting one or more panels from the list on the left.  
+Click on the right arrow, to exclude the selected panel(s).
+Select an excluded panel and click on the left arrow, to include the toolbar again.
 
 ### Include workbenches
 <img src="https://github.com/user-attachments/assets/9bcafc02-c11f-491b-b792-a279873595f0" height="500">
@@ -64,9 +90,9 @@ Select an included workbench and click on the left arrow, to exclude the workben
 ### Combine panels
 <img src="https://github.com/user-attachments/assets/f94ae95f-70ac-417c-a49d-d9a9bb7f8e65" height="500">
 
-You can create your own custom panels based on one or more toolbars. This can be useful when a workbench has a few very short toolbars or when a toolbar has a really long name.  
-Panels are workbench specific. It is not possible to mix toolbars from different workbenches into one panel.
-However, custom made toolbars are included. So you can create a custom toolbar with the normal FreeCAD toolbar UI. This toolbar is then also included in the ribbon as a panel.  
+This is one of two methods to create custom panels. With this method you can create your own custom panels by combining panels. This can be useful when a workbench has a few panels with only one or two buttons.  
+Combined panels are workbench specific. It is not possible to mix panels from different workbenches into one panel.
+However, custom made panels are included. So you can create a custom panel with the normal FreeCAD toolbar UI. This toolbar is then also included in the ribbon as a panel.  
   
 <ins>Combine panels</ins>  
 To combine panels, take the following steps:
