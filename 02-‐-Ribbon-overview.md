@@ -1,4 +1,4 @@
-![image](https://github.com/user-attachments/assets/391a90b0-d27c-4141-a12e-db05607805d1)
+![image](https://github.com/user-attachments/assets/0c4b0682-001e-46a4-9c2f-be70a1e23a77)
 
 The ribbon exists of the following sections:
 * Ribbon tab bar
@@ -20,10 +20,9 @@ The panels can have small, medium and large buttons. The panels are divided in r
 
 
 <ins>The application menu</ins>  
-<img src="https://github.com/user-attachments/assets/5f752e07-b83c-4dbb-bdd6-2b7f5f36a664" height="500">  
+<img src="https://github.com/user-attachments/assets/bb5bae15-e54d-4001-b53d-2baffba1b7e9" height="300">  
 
 The FreeCAD menus are the menus from the standard menubar. Specific workbench toolbars will also be here equal to the menus from the standard menubar .
-If you want the see the standard menubar press "alt". (In linux click first on the ribbon).
   
 The menu "Customize..." consists of three buttons:
 * Ribbon Design -> Shows the ribbon design dialog
@@ -31,7 +30,9 @@ The menu "Customize..." consists of three buttons:
 
 * Ribbon Preferences -> Shows the ribbon preferences dialog
 * Scripts -> Submenu with scripts to help setup your personal ribbon design.
-* About FreeCAD Ribbon -> Opens the "About" page in this wiki.
+* "What's new?" -> opens the change log. (Chapter 7 in this wiki)
+* "Ribbon help" -> opens this wiki page.
+* "About FreeCAD Ribbon" -> Opens a dialog with information and the license of the FreeCAD-Ribbon.
   
 <ins>The quick access toolbar</ins>  
 The quick access toolbar contains commands that are often used in every workbench. As default these commands are:
@@ -46,7 +47,8 @@ The quick access toolbar contains commands that are often used in every workbenc
    
 <ins>The right toolbar</ins>   
 The right toolbar has the following buttons:
-- a collapse button to fold or unfold the ribbon
 - a Pin button to fix the ribbon or enable autohide.
-- The standard helpbutton from FreeCAD  
+- The standard helpbutton from FreeCAD
+- When the searchbar add-on is installed, the searchbar is placed here  
+
 
