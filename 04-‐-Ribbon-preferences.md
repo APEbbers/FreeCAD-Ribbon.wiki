@@ -1,4 +1,4 @@
-<img src="https://github.com/user-attachments/assets/c958eaaa-a784-4102-9fa8-31f6dce82a39" height="500">  
+<img src="https://github.com/user-attachments/assets/b8a1f0ef-fa7a-45e1-a16a-717618066cc3" height="500">  
   
 The preference dialog consists of the following tabs:
 - General
@@ -38,10 +38,16 @@ Here you can set the following settings:
 - Scroll speed for the scroll buttons
 
 ### Miscellaneous
-<img src="https://github.com/user-attachments/assets/5b722d0d-7da4-4f44-94be-78dfa9fb6cfe" height="500">  
+<img src="https://github.com/user-attachments/assets/524d7e49-ef88-42b6-af2b-af8e78dc9f79" height="500">  
   
 On this tab, you will find settings that are not categorized.
-Currently you can set here the preferred view panel:
-- Individual views panel
-- View panel (based on the classic FreeCAD views toolbar
-- Views panel (FreeCAD Ribbon specific design)
+You can set: 
+- The preferred view panel:
+  - Individual views panel
+  - View panel (based on the classic FreeCAD views toolbar
+  - Views panel (FreeCAD Ribbon specific design, created as a new panel) 
+- The use of a standard "Tools" panel.  
+  
+_Notes:_
+1. After unchecking "Use standard Tools panel", you have to remove the panel from the "New panels" tab in the layout menu.  
+1. The Tools and Views panel can be changed afterwards. Only when the panels are removed, they will be recreated on the next startup.
