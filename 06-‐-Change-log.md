@@ -20,7 +20,8 @@
 - The layout- and preference menu can now be stretched and after closing the size will be remembered for the next time.
 - Several bugfixes (e.g., the help buttons didn't always open the correct page)
 
-## Version v1.4.x:
+<details>
+<summary>Version 1.4.x </summary>
 
 ### New features and improvements:
 - MacOS is now supported (from version 1.4.16 onwards)
