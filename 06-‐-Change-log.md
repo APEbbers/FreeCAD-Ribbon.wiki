@@ -1,4 +1,4 @@
-## Version v1.5.x (upcoming):
+## Version v1.5.x:
 - New import/export functions for:
   - Ribbon layout
   - Custom panels
