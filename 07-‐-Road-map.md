@@ -11,7 +11,7 @@
 - Import layout per workbench (for sharing ecosystem)
 - Set different Icons for pin states
 
-### Version 1.5.x
+### Version 1.5.x _(current)_
 - Add import/export function for:
   - Ribbon layout _(Done)_
   - Custom panels _(Done)_
@@ -25,7 +25,7 @@
 
 ### Already implemented
 <details>
-<summary>Version 1.4.x _(current)_</summary>
+<summary>Version 1.4.x </summary>
 
 - Fix issue with overlays causing the ribbon to disappear in FC 1.0
 - Fix issue where buttons are transparant in FC 0.21
