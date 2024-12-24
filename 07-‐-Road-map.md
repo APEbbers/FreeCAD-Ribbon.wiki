@@ -13,15 +13,15 @@
 
 ### Version 1.5.x _(current)_
 - Add import/export function for:
-  - Ribbon layout _(Done)_
-  - Custom panels _(Done)_
-  - Dropdown buttons _(Done)_
-- Add option to create panels from commands instead of toolbars _(Done)_
-- Add option to create dropdown butons _(Done)_
-- Add a section that implement the functions from scripts with in the design menu _(Done)_
-- Add custom Overlay function to exclude the ribbon from Overlay _(Done)_
-- Implement serialize function from SearchBar add-on to speedup loading time for Design menu _(Done)_
-- Shorten panel labels by removing workbench names _(Done)_
+  - Ribbon layout
+  - Custom panels 
+  - Dropdown buttons 
+- Add option to create panels from commands instead of toolbars 
+- Add option to create dropdown butons 
+- Add a section that implement the functions from scripts with in the design menu
+- Add custom Overlay function to exclude the ribbon from Overlay 
+- Implement serialize function from SearchBar add-on to speedup loading time for Design menu 
+- Shorten panel labels by removing workbench names 
 
 ### Already implemented
 <details>
