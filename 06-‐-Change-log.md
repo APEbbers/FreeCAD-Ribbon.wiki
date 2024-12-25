@@ -14,6 +14,7 @@
 - It is now possible to set the size for all buttons in a panel.
 - A new overlay function is created to exclude the ribbon. 
   This solves issues with the ribbon being difficult to bring back after the overlay function was toggled
+- The original Overlay Function can be enabled on your own risk. _(from 1.5.1 onwards)_
 - The icon data is now stored in a data file. This results in a faster loading time of the Layout menu. (After the first time generating the data file).
 - The titles of the panels are shortened by removing the workbench name from the panel title.
 - The spacing between buttons is reduced. This improves the overal look and feel of the ribbon.
