@@ -7,9 +7,9 @@
 - Add shortcut key to application button
 - Add option to exclude buttons
 - Look into option to disable panel titles (decision needed)
-- Look into text on two rows for large buttons _Done_
+- Look into text on two rows for large buttons _(Done)_
 - Import layout per workbench (for sharing ecosystem)
-- Set different Icons for pin states _Done_
+- Set different Icons for pin states _(Done)_
 
 ### Version 1.5.x _(current)_
 - Add import/export function for:
