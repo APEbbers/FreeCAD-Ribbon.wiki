@@ -9,7 +9,7 @@
 - Look into option to disable panel titles (decision needed)
 - Look into text on two rows for large buttons _Done_
 - Import layout per workbench (for sharing ecosystem)
-- Set different Icons for pin states
+- Set different Icons for pin states _Done_
 
 ### Version 1.5.x _(current)_
 - Add import/export function for:
