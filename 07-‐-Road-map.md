@@ -8,7 +8,7 @@
 - Add option to exclude buttons _(Done)_
 - Look into option to disable panel titles (decision needed)
 - Look into text on two rows for large buttons _(Done)_
-- Import layout per workbench (for sharing ecosystem)
+- Import layout per workbench (for sharing ecosystem) _(Done)_
 - Set different Icons for pin states _(Done)_
 
 ### Version 1.5.x _(current)_
