@@ -1,9 +1,9 @@
 ## Short term
 ### Version 1.6.x
 - Add an option to set custom icons and colors for:
-  - Scrollbuttons
-  - Applicationbutton
-  - Button border colors
+  - Scrollbuttons _(Done)_
+  - Applicationbutton _(Done)_
+  - Button border colors _(Done)_
 - Add shortcut key to application button
 - Add option to exclude buttons
 - Look into option to disable panel titles (decision needed)
