@@ -5,7 +5,7 @@
   - Applicationbutton _(Done)_
   - Button border colors _(Done)_
 - Add shortcut key to application button
-- Add option to exclude buttons
+- Add option to exclude buttons _(Done)_
 - Look into option to disable panel titles (decision needed)
 - Look into text on two rows for large buttons _(Done)_
 - Import layout per workbench (for sharing ecosystem)
