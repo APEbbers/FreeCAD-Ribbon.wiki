@@ -6,7 +6,7 @@
   - Button border colors _(Done)_
 - Add shortcut key to application button _(Done)_
 - Add option to exclude buttons _(Done)_
-- Look into option to disable panel titles (decision needed)
+- Look into option to disable panel titles _(Decided not to implement)_
 - Look into text on two rows for large buttons _(Done)_
 - Import layout per workbench (for sharing ecosystem) _(Done)_
 - Set different Icons for pin states _(Done)_
