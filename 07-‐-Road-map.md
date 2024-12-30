@@ -4,7 +4,7 @@
   - Scrollbuttons _(Done)_
   - Applicationbutton _(Done)_
   - Button border colors _(Done)_
-- Add shortcut key to application button
+- Add shortcut key to application button _(Done)_
 - Add option to exclude buttons _(Done)_
 - Look into option to disable panel titles (decision needed)
 - Look into text on two rows for large buttons _(Done)_
