@@ -1,3 +1,26 @@
+## Version v1.6.x: (_Upcoming_)
+- It is now possible to set custom icons for:
+  - Scrollbuttons
+  - Overflow menu button
+  - Pin button
+- It is now possible to set custom colors for:
+  - Application button background
+  - Button borders
+  - Button color when hovering over
+- Borders can now be disabled for buttons (except the application button).
+- A shortcut key is added to the application menu. The shortcut key can be changed in the preference menu.
+- Buttons can now be excluded by disabling them in the layout dialog under the ribbon design tab
+- Text for large and medium size buttons can now be set to two lines by enabling wrapping.  
+  ![image](https://github.com/user-attachments/assets/f9f746b0-b34c-46f6-bfc5-db29246e73cd) 
+- Large buttons with dropdown menus have now the arrow at the bottom:  
+  ![image](https://github.com/user-attachments/assets/c9caaceb-a79a-481f-8f15-c1fbf02f0d70)
+- When text is enabled, the click area for menus is enlarged by including the text.  
+  This makes it easier to click on a menu and improves user experience.
+- It is now possible to import a layout for a specific workbench. This can be used to share layouts or try out various different layouts
+- The pinbutton now shows different icons depending on the state. (Pinned or not pinned.)
+- Tabs can now be set to icon only:  
+  ![image](https://github.com/user-attachments/assets/184c9347-df8f-4c38-b9a7-7b7ee8431820)
+
 ## Version v1.5.x:
 - New import/export functions for:
   - Ribbon layout
