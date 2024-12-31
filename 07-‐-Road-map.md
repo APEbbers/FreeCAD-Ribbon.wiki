@@ -51,3 +51,4 @@
 - Move the wiki content to FreeCAD help
 - custom names for panels (needs investigation)
 - Change license to MIT or LGPL (After drag and drop function is working)
+- Stop support for FreeCAD 0.21 and older
