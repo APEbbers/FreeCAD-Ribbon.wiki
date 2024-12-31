@@ -49,7 +49,5 @@
 - Implement drag and drop function
 - Implement customization by context menus
 - Move the wiki content to FreeCAD help
-- Optimize PyQtRibbon package to: 
-  - allow only icons for tabs
 - custom names for panels (needs investigation)
 - Change license to MIT or LGPL (After drag and drop function is working)
