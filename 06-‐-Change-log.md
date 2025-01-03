@@ -14,12 +14,22 @@
   ![image](https://github.com/user-attachments/assets/f9f746b0-b34c-46f6-bfc5-db29246e73cd) 
 - Large buttons with dropdown menus have now the arrow at the bottom:  
   ![image](https://github.com/user-attachments/assets/c9caaceb-a79a-481f-8f15-c1fbf02f0d70)
-- When text is enabled, the click area for menus is enlarged by including the text.  
-  This makes it easier to click on a menu and improves user experience.
 - It is now possible to import a layout for a specific workbench. This can be used to share layouts or try out various different layouts
 - The pinbutton now shows different icons depending on the state. (Pinned or not pinned.)
 - Tabs can now be set to icon only:  
   ![image](https://github.com/user-attachments/assets/184c9347-df8f-4c38-b9a7-7b7ee8431820)
+  
+UI improvements:  
+- The click area for dropdown menus is slightly enlarged. This makes it easier to click on a menu and improves user experience.    
+  ![image](https://github.com/user-attachments/assets/396f01cb-bbdb-463b-934f-4c6bdeabf4d7)
+![image](https://github.com/user-attachments/assets/b3d9105a-b444-4c01-adac-652750ec285f)
+- When text is enabled, the click area for menus is enlarged by including the text.  
+  This makes it easier to click on a menu and improves user experience.   
+  ![image](https://github.com/user-attachments/assets/2a08f217-3fcc-442b-8f43-2bd228f2bc71)
+- For dropdown buttons, the click areas for the first command and the menu highlighted separately. 
+  This makes it better visual that you are clicking on the menu. 
+  ![image](https://github.com/user-attachments/assets/1fbfb4c1-a26c-4a75-b47d-005fedaac9a3)
+![image](https://github.com/user-attachments/assets/11fde5a1-d54f-4be3-bfc5-124bdf93922e)
 
 ## Version v1.5.x:
 - New import/export functions for:
