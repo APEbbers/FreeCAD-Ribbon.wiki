@@ -11,10 +11,10 @@
 - A shortcut key is added to the application menu. The shortcut key can be changed in the preference menu.
 - Buttons can now be excluded by disabling them in the layout dialog under the ribbon design tab
 - Text for large and medium size buttons can now be set to two lines by enabling wrapping.  
-  ![image](https://github.com/user-attachments/assets/f9f746b0-b34c-46f6-bfc5-db29246e73cd) 
+  ![image](https://github.com/user-attachments/assets/f9f746b0-b34c-46f6-bfc5-db29246e73cd)  
 - Large buttons with dropdown menus have now the arrow at the bottom:  
-  ![image](https://github.com/user-attachments/assets/c9caaceb-a79a-481f-8f15-c1fbf02f0d70)
-- It is now possible to import a layout for a specific workbench. This can be used to share layouts or try out various different layouts
+  ![image](https://github.com/user-attachments/assets/c9caaceb-a79a-481f-8f15-c1fbf02f0d70)  
+- It is now possible to import a layout for a specific workbench. This can be used to share layouts or try out various different layouts  
 - The pinbutton now shows different icons depending on the state. (Pinned or not pinned.)
 - Tabs can now be set to icon only:  
   ![image](https://github.com/user-attachments/assets/184c9347-df8f-4c38-b9a7-7b7ee8431820)
