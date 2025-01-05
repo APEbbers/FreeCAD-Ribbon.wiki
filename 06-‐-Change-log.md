@@ -8,10 +8,13 @@
   - Button borders
   - Button color when hovering over
 - Borders can now be disabled for buttons (except the application button).
+- The application button is redesigned, simplified and has the same height as the other buttons on the quick acces toolbar.
+  ![image](https://github.com/user-attachments/assets/e03bf78a-3ea1-471e-9d78-85e093098e39)
+- The size for quick access toolbar buttons, tabbar and right toolbar buttons are now set by one setting.
 - A shortcut key is added to the application menu. The shortcut key can be changed in the preference menu.
 - Buttons can now be excluded by disabling them in the layout dialog under the ribbon design tab
 - Text for large and medium size buttons can now be set to two lines by enabling wrapping.  
-  ![image](https://github.com/user-attachments/assets/f9f746b0-b34c-46f6-bfc5-db29246e73cd)  
+  ![image](https://github.com/user-attachments/assets/5074647c-091e-49f8-a6a6-7524327927c1)
 - Large buttons with dropdown menus have now the arrow at the bottom:  
   ![image](https://github.com/user-attachments/assets/c9caaceb-a79a-481f-8f15-c1fbf02f0d70)  
 - It is now possible to import a layout for a specific workbench. This can be used to share layouts or try out various different layouts  
