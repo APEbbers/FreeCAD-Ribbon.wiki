@@ -1,4 +1,4 @@
-![image](https://github.com/user-attachments/assets/e1845787-e69c-4cc2-bf31-8374da10b3c2)
+![image](https://github.com/user-attachments/assets/829ff67f-e162-495a-ba78-ede7c6c3c942)
 
 The ribbon exists of the following sections:
 * Ribbon tab bar
