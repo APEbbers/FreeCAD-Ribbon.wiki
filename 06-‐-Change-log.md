@@ -1,6 +1,6 @@
-## Version v1.6.x: (_Upcoming_)
+## Version v1.6.x: 
 - It is now possible to set custom icons for:
-  - Scrollbuttons
+  - Scroll buttons
   - Overflow menu button
   - Pin button
 - It is now possible to set custom colors for:
@@ -10,7 +10,7 @@
 - Borders can now be disabled for buttons (except the application button).
 - The application button is redesigned, simplified and has the same height as the other buttons on the quick acces toolbar.
   ![image](https://github.com/user-attachments/assets/e03bf78a-3ea1-471e-9d78-85e093098e39)
-- The size for quick access toolbar buttons, tabbar and right toolbar buttons are now set by one setting.
+- The size for quick access toolbar buttons, tab bar and right toolbar buttons are now set by one setting.
 - A shortcut key is added to the application menu. The shortcut key can be changed in the preference menu.
 - Buttons can now be excluded by disabling them in the layout dialog under the ribbon design tab
 - Text for large and medium size buttons can now be set to two lines by enabling wrapping.  
@@ -34,7 +34,11 @@ UI improvements:
   ![image](https://github.com/user-attachments/assets/1fbfb4c1-a26c-4a75-b47d-005fedaac9a3)
 ![image](https://github.com/user-attachments/assets/11fde5a1-d54f-4be3-bfc5-124bdf93922e)
 
-## Version v1.5.x:
+<details>
+<summary>Previous versions </summary>  
+
+### Version 1.5.x 
+
 - New import/export functions for:
   - Ribbon layout
   - Custom panels
@@ -57,8 +61,7 @@ UI improvements:
 - The layout- and preference menu can now be stretched and after closing the size will be remembered for the next time.
 - Several bugfixes (e.g., the help buttons didn't always open the correct page)
 
-<details>
-<summary>Version 1.4.x </summary>
+### Version 1.4.x
 
 ### New features and improvements:
 - MacOS is now supported (from version 1.4.16 onwards)
@@ -70,15 +73,15 @@ UI improvements:
 - New view panel.
 - Besides the new view panel, under preferences you can select the standard "view" panel or  
   "individual views" panel as preferred view panel
-- Improved scroll function for tabbar
-- The scroll speed can be adjusted for both the tabbar and ribbon
+- Improved scroll function for tab bar
+- The scroll speed can be adjusted for both the tab bar and ribbon
 - The amount of scroll per click can be adjusted for the scroll buttons of the ribbon.
 - The preferences dialog has now a reset button.
 
 ### UI changes:
 - New design for application button
 - New icons added for scroll buttons and overflow menus
-- Icon sizes for quickaccess toolbar, tabbar, right toolbar and application button can now be set independently
+- Icon sizes for quick access toolbar, tab bar, right toolbar and application button can now be set independently
 - Tabbar tabs can be set with or without icons
 - The button size for the large buttons can now also be set, like with small and medium buttons
 - vertical spacing between buttons is reduces. (v1.4.5.3)
@@ -96,7 +99,7 @@ UI improvements:
 - "SetIconSize_ToolbarSpecific.py" is added to set the icon size for commands in specific panels
 
 ### Fixes:
-- Fixed issue where the overlay toggle function in FreeCAD 1.0 causes the ribbon to dissapear
+- Fixed issue where the overlay toggle function in FreeCAD 1.0 causes the ribbon to disappear
 - Fixed issue where font color for tabs was not according FreeCAD theme
-- Fixed transparant scrollbuttons in FreeCAD 0.21
+- Fixed transparant scroll buttons in FreeCAD 0.21
 
