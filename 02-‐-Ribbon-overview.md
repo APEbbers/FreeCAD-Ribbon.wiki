@@ -1,4 +1,4 @@
-![image](https://github.com/user-attachments/assets/0c4b0682-001e-46a4-9c2f-be70a1e23a77)
+![image](https://github.com/user-attachments/assets/e1845787-e69c-4cc2-bf31-8374da10b3c2)
 
 The ribbon exists of the following sections:
 * Ribbon tab bar
@@ -20,7 +20,7 @@ The panels can have small, medium and large buttons. The panels are divided in r
 
 
 <ins>The application menu</ins>  
-<img src="https://github.com/user-attachments/assets/bb5bae15-e54d-4001-b53d-2baffba1b7e9" height="300">  
+<img src="https://github.com/user-attachments/assets/66ad525f-d275-44c4-8d38-85d393856d9d" height="300">  
 
 The FreeCAD menus are the menus from the standard menubar. Specific workbench toolbars will also be here equal to the menus from the standard menubar .
   
