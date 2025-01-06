@@ -4,7 +4,7 @@ Please be aware that in order to get all the commands per toolbar and per workbe
 The dialog will modify the "RibbonStructure.json" file which is used to store the design of the ribbon UI.
   
 ### The UI
-<img src="https://github.com/user-attachments/assets/fc3b0be5-ad98-4e4e-ac11-13b9dd3fc8b9" height="500">
+<img src="https://github.com/user-attachments/assets/2fe4b3d1-e881-4f48-bd10-cd9190ebd16a" height="500">  
 
 The Ui is divided in 5 main sections:
 * The button to generate or update the data file
@@ -37,7 +37,7 @@ This is the same dialog used with the addon manager.
 This button opens the home page of this wiki in your default browser.
   
 ### The initial setup
-<img src="https://github.com/user-attachments/assets/f371dc67-01a3-4e1f-8c3a-1d8f821794ce" height="500">
+<img src="https://github.com/user-attachments/assets/d14810a8-7586-451d-bb25-5d2ce60d689d" height="500">  
   
 <ins>Import/Export functions</ins>  
 On the top left you find the functions to import and export the ribbon design file. This is the file "RibbonStructure.json". There are currently 5 functions:
@@ -45,6 +45,8 @@ On the top left you find the functions to import and export the ribbon design fi
 - Export the current layout.
 - Import custom panels.
 - Import dropdown buttons
+- Import layouts for specific workbenches  
+
 The file from which the import is done, can be either a complete RibbonStructure.json file or a json file that contains only the data that needs to be added or updated.
 
 <ins>Set the default size of the buttons</ins>  
@@ -142,10 +144,11 @@ To create a panel, take the following steps:
 You can remove a panel, by selecting it in the top dropdown and click on the "remove" button.
   
 ### Ribbon design
-<img src="https://github.com/user-attachments/assets/771b8deb-b796-4583-924b-b0c419fe4862" height="500">  
+<img src="https://github.com/user-attachments/assets/9ed6f3cf-6e83-4030-beef-a48681d59383" height="500"> 
 
 Here you can design your ribbon for each workbench that you have installed. On the left part of the dialog, you can change per panel the following:  
 - Set the size of the command button to small, medium or large  
+- Enable or disable a command button  
 - Change the text for the command  
 - change the position of the command  
 - add separators to organize your commands  
