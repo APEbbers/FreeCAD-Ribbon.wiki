@@ -1,4 +1,4 @@
-<img src="https://github.com/user-attachments/assets/b8a1f0ef-fa7a-45e1-a16a-717618066cc3" height="500">  
+<img src="https://github.com/user-attachments/assets/2fbc4a23-593d-4bf2-9491-8fd4b29566ff" height="500">  
   
 The preference dialog consists of the following tabs:
 - General
@@ -31,15 +31,29 @@ Here you can set the following settings:
 1. Select a stylesheet for the ribbon. Standard is "default.qss" selected, but you can create your own stylesheet.
   
 ### Navigation settings
-<img src="https://github.com/user-attachments/assets/7fa02ba5-8269-4fdc-ad4d-5f5f46f9b320" height="500">  
+<img src="https://github.com/user-attachments/assets/d7db0669-c3c6-48f0-85f1-89a4c1a7ae8e" height="500">  
   
  Here you can set the following settings:
 - Scroll speed for the mouse wheel
-- Scroll speed for the scroll buttons
+- Scroll speed for the scroll buttons  
+
+### Colors and Icons
+![image](https://github.com/user-attachments/assets/c90d5928-08d3-45e3-a135-b7ef22866755)
+
+You can set your own colors for:
+- The borders of the buttons when you hover over them  
+- The background of the buttons when you hover over them  
+- The background color for the application button
+
+You can also choose your own icons for:
+- The scroll buttons of the tab bar  
+- The scroll buttons of the ribbon  
+- The overflow menu for extra command
+- The icons for the pin button 
 
 ### Miscellaneous
-<img src="https://github.com/user-attachments/assets/524d7e49-ef88-42b6-af2b-af8e78dc9f79" height="500">  
-  
+<img src="https://github.com/user-attachments/assets/0033bb59-c85e-4dce-8fd8-a9e7b8dfb817" height="500">  
+
 On this tab, you will find settings that are not categorized.
 You can set: 
 - The preferred view panel:
@@ -47,6 +61,11 @@ You can set:
   - View panel (based on the classic FreeCAD views toolbar
   - Views panel (FreeCAD Ribbon specific design, created as a new panel) 
 - The use of a standard "Tools" panel.  
+- You can enable the original overlay function of FreeCAD. However, the original overlay function has compatibility issues. Enable this on your own risk.  
+  This is also the reason that the pinbutton is removed when these functions are enabled.  
+  _In case there is an issue, you can restore the default overlay function by adding a file named "OVERLAY_DISABLED" (No extension) in the folder of the_   
+  _add-on._
+- The application menu has now a shortcut key. The default is "alt-A". You can change the shortcut if desired. When a shortcut is already taken, a note will show up.
   
 _Notes:_
 1. After unchecking "Use standard Tools panel", you have to remove the panel from the "New panels" tab in the layout menu.  
