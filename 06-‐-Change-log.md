@@ -30,7 +30,7 @@ UI improvements:
   This makes it easier to click on a menu and improves user experience.   
   ![image](https://github.com/user-attachments/assets/2a08f217-3fcc-442b-8f43-2bd228f2bc71)
 - For dropdown buttons, the click areas for the first command and the menu highlighted separately. 
-  This makes it better visual that you are clicking on the menu. 
+  This makes it better visual that you are clicking on the menu.  
   ![image](https://github.com/user-attachments/assets/1fbfb4c1-a26c-4a75-b47d-005fedaac9a3)
 ![image](https://github.com/user-attachments/assets/11fde5a1-d54f-4be3-bfc5-124bdf93922e)
 
