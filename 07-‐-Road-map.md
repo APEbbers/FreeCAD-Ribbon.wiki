@@ -16,6 +16,9 @@
 - Import layout per workbench (for sharing ecosystem) _(Done)_
 - Set different Icons for pin states _(Done)_
 
+### Older versions _(Done)_
+<details>  
+
 ### Version 1.5.x 
 - Add import/export function for:
   - Ribbon layout
@@ -28,9 +31,7 @@
 - Implement serialize function from SearchBar add-on to speedup loading time for Design menu 
 - Shorten panel labels by removing workbench names 
 
-### Already implemented
-<details>
-<summary>Version 1.4.x </summary>
+### Version 1.4.x
 
 - Fix issue with overlays causing the ribbon to disappear in FC 1.0
 - Fix issue where buttons are transparant in FC 0.21
@@ -48,6 +49,7 @@
   - Include a size setting for large icons
 - Make the existing of the Wiki page more clear
 </details>
+</summary>
 
 ## Long term
 ### v2.x
