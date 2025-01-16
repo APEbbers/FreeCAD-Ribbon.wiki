@@ -1,5 +1,10 @@
 ## Short term
-### Version 1.6.x
+### Version 1.7.x
+- Improve support for other stylesheets (Without manually adapt the ribbon for every possible stylesheet)
+- Add Ribbon menu entries to global menu for MacOS
+- Add option for specific positions for global custom panels
+
+### Version 1.6.x _(current)_
 - Add an option to set custom icons and colors for:
   - Scrollbuttons _(Done)_
   - Applicationbutton _(Done)_
@@ -11,7 +16,7 @@
 - Import layout per workbench (for sharing ecosystem) _(Done)_
 - Set different Icons for pin states _(Done)_
 
-### Version 1.5.x _(current)_
+### Version 1.5.x 
 - Add import/export function for:
   - Ribbon layout
   - Custom panels 
