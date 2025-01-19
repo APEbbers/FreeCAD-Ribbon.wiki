@@ -1,6 +1,6 @@
 ## Short term
 ### Version 1.7.x
-- Improve support for other stylesheets (Without manually adapt the ribbon for every possible stylesheet)
+- Improve support for other stylesheets (Without manually adapt the ribbon for every possible stylesheet) _(Done)_
 - Add Ribbon menu entries to global menu for MacOS
 - Add option for specific positions for global custom panels
 
