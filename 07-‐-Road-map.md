@@ -2,7 +2,7 @@
 ### Version 1.7.x
 - Improve support for other stylesheets (Without manually adapt the ribbon for every possible stylesheet) _(Done)_
 - Add Ribbon menu entries to global menu for MacOS _(Done)_
-- Add option for specific positions for global custom panels
+- Add option for specific initial positions for custom panels _(Done)_
 
 ### Version 1.6.x _(current)_
 - Add an option to set custom icons and colors for:
