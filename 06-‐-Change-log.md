@@ -1,3 +1,22 @@
+## Version v1.7.x: (_Upcoming_)
+- It is now possible to set the initial position for custom panels to left or right
+- When hovering over tabs, the tabs will be highlighted similar as with buttons
+- Tabs are now highlighted when activated.
+- Tabs have now tooltips. especially useful when tabs are set to icon only  
+  ![image](https://github.com/user-attachments/assets/3d84acd9-3d76-4127-bb3e-47688baaca9a)  
+- The help menu is relocated to the right toolbar and extended with the Ribbon menus  
+  ![image](https://github.com/user-attachments/assets/ffcf2f9d-6657-450b-ab8d-2bf6c8ebe027)  
+- a preference button is added to the right toolbar with:
+  - a button for FreeCAD preferences
+  - a preference menu with the Ribbon setting menus  
+    ![image](https://github.com/user-attachments/assets/40607a47-6209-449d-bd90-a68e0360f879)  
+  - When using the ribbon overlay function, a button is added to the right toolbar  
+    ![image](https://github.com/user-attachments/assets/2441ba1e-7f87-4fc0-9dfc-1eeb9ff2a3d5)  
+- On macOS, the ribbon setting menus are added to the menubar.
+- Font sizes are corrected. On certain screen sizes, the text was shown with the wrong font size.
+
+
+
 ## Version v1.6.x: 
 - It is now possible to set custom icons for:
   - Scroll buttons
