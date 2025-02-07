@@ -1,4 +1,4 @@
-## Version v1.7.x: (_Upcoming_)
+## Version v1.7.x:
 - It is now possible to set the initial position for custom panels to left or right
 - When hovering over tabs, the tabs will be highlighted similar as with buttons
 - Tabs are now highlighted when activated.
@@ -16,7 +16,8 @@
 - Font sizes are corrected. On certain screen sizes, the text was shown with the wrong font size.
 - The ribbons overlay function is improved. Now the positions of the panels remain when overlay is toggled.
 
-
+<details>
+<summary>Previous versions </summary>  
 
 ## Version v1.6.x: 
 - It is now possible to set custom icons for:
@@ -54,8 +55,6 @@ UI improvements:
   ![image](https://github.com/user-attachments/assets/1fbfb4c1-a26c-4a75-b47d-005fedaac9a3)
 ![image](https://github.com/user-attachments/assets/11fde5a1-d54f-4be3-bfc5-124bdf93922e)
 
-<details>
-<summary>Previous versions </summary>  
 
 ### Version 1.5.x 
 
