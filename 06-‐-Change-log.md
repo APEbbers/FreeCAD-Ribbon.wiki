@@ -14,6 +14,7 @@
     ![image](https://github.com/user-attachments/assets/2441ba1e-7f87-4fc0-9dfc-1eeb9ff2a3d5)  
 - On macOS, the ribbon setting menus are added to the menubar.
 - Font sizes are corrected. On certain screen sizes, the text was shown with the wrong font size.
+- The ribbons overlay function is improved. Now the positions of the panels remain when overlay is toggled.
 
 
 
