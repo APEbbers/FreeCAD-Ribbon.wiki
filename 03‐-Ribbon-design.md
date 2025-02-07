@@ -4,7 +4,7 @@ Please be aware that in order to get all the commands per toolbar and per workbe
 The dialog will modify the "RibbonStructure.json" file which is used to store the design of the ribbon UI.
   
 ### The UI
-<img src="https://github.com/user-attachments/assets/2fe4b3d1-e881-4f48-bd10-cd9190ebd16a" height="500">  
+<img src="https://github.com/user-attachments/assets/8e5949ee-13cd-4538-bdcc-deb8b693cf3b" height="500">  
 
 The Ui is divided in 5 main sections:
 * The button to generate or update the data file
@@ -37,7 +37,7 @@ This is the same dialog used with the addon manager.
 This button opens the home page of this wiki in your default browser.
   
 ### The initial setup
-<img src="https://github.com/user-attachments/assets/d14810a8-7586-451d-bb25-5d2ce60d689d" height="500">  
+<img src="https://github.com/user-attachments/assets/8e5949ee-13cd-4538-bdcc-deb8b693cf3b" height="500">  
   
 <ins>Import/Export functions</ins>  
 On the top left you find the functions to import and export the ribbon design file. This is the file "RibbonStructure.json". There are currently 5 functions:
@@ -48,6 +48,11 @@ On the top left you find the functions to import and export the ribbon design fi
 - Import layouts for specific workbenches  
 
 The file from which the import is done, can be either a complete RibbonStructure.json file or a json file that contains only the data that needs to be added or updated.
+
+<ins>Set the initial position of custom panels</ins>  
+When you create a custom panel, its position is initially put at the end (right side) of the ribbon. Here you can set the position to the left if desired. 
+  
+_Note: This is only the initial position. After you have changed its position in the ribbon design tab, you have to change its position from the design tab always._
 
 <ins>Set the default size of the buttons</ins>  
 You can set the button size for the buttons for:
