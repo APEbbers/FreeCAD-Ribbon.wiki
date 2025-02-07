@@ -83,7 +83,7 @@ UI improvements:
 
 ### Version 1.4.x
 
-### New features and improvements:
+New features and improvements:
 - MacOS is now supported (from version 1.4.16 onwards)
 - After an overlay toggle, just restarting FreeCAD restores the ribbon
 - Global toolbars are now imported as panels as default
@@ -98,7 +98,7 @@ UI improvements:
 - The amount of scroll per click can be adjusted for the scroll buttons of the ribbon.
 - The preferences dialog has now a reset button.
 
-### UI changes:
+UI changes:
 - New design for application button
 - New icons added for scroll buttons and overflow menus
 - Icon sizes for quick access toolbar, tab bar, right toolbar and application button can now be set independently
@@ -110,7 +110,7 @@ UI improvements:
 - "What's new?" button added to the application menu
 - "About" button now launches a dialog with the license
 
-### Scripts:
+Scripts:
 - "CreateDefaultRibbonStructure.py" is improved. At the top of the file users can now:
   - disable customization import
   - Set the size for every first icon in each panel
@@ -118,7 +118,7 @@ UI improvements:
 - "OrderPanels.py" is added to sort specific toolbars for all workbenches
 - "SetIconSize_ToolbarSpecific.py" is added to set the icon size for commands in specific panels
 
-### Fixes:
+Fixes:
 - Fixed issue where the overlay toggle function in FreeCAD 1.0 causes the ribbon to disappear
 - Fixed issue where font color for tabs was not according FreeCAD theme
 - Fixed transparant scroll buttons in FreeCAD 0.21
