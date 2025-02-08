@@ -3,6 +3,7 @@
 - Improve and expand overlay function
 - Look into adding font settings to preferences
 - Look for alternative for QTextEdit. (Must remain ready for user input)
+- Implement KeyboardSSH(or equivalent) module for better keyboard input detection
 
 ### Version 1.7.x _(current)_
 - Improve support for other stylesheets (Without manually adapt the ribbon for every possible stylesheet) _(Done)_
