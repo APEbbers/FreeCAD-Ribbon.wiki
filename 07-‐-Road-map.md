@@ -1,10 +1,15 @@
 ## Short term
-### Version 1.7.x
+### Version 1.8.x
+- Improve and expand overlay function
+- Look into adding font settings to preferences
+- Look for alternative for QTextEdit. (Must remain ready for user input)
+
+### Version 1.7.x _(current)_
 - Improve support for other stylesheets (Without manually adapt the ribbon for every possible stylesheet) _(Done)_
 - Add Ribbon menu entries to global menu for MacOS _(Done)_
 - Add option for specific initial positions for custom panels _(Done)_
 
-### Version 1.6.x _(current)_
+### Version 1.6.x 
 - Add an option to set custom icons and colors for:
   - Scrollbuttons _(Done)_
   - Applicationbutton _(Done)_
