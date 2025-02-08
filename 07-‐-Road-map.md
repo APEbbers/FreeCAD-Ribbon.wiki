@@ -9,6 +9,9 @@
 - Add Ribbon menu entries to global menu for MacOS _(Done)_
 - Add option for specific initial positions for custom panels _(Done)_
 
+### Older versions _(Done)_
+<details>  
+
 ### Version 1.6.x 
 - Add an option to set custom icons and colors for:
   - Scrollbuttons _(Done)_
@@ -20,9 +23,6 @@
 - Look into text on two rows for large buttons _(Done)_
 - Import layout per workbench (for sharing ecosystem) _(Done)_
 - Set different Icons for pin states _(Done)_
-
-### Older versions _(Done)_
-<details>  
 
 ### Version 1.5.x 
 - Add import/export function for:
