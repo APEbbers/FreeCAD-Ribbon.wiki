@@ -62,8 +62,19 @@
 ## Long term
 ### v2.x
 - Implement drag and drop function
+  - Add/remove buttons by drag/drop
+  - Reorder tabs
+  - Reorder panels
 - Implement customization by context menus
+  - Buttons:
+    - Set size
+    - Set label on/of
+    - Set label text
+    - Set shortcut
+    - Set buttons on/of
+  - Set tabs on/of
+  - Set panels on/of
 - Move the wiki content to FreeCAD help
 - custom names for panels (needs investigation)
-- Change license to MIT or LGPL (After drag and drop function is working)
+- Change license to MIT or LGPL (After new WoW is working)
 - Stop support for FreeCAD 0.21 and older
