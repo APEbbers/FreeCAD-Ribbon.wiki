@@ -1,11 +1,16 @@
 ## Version v1.8.x: _(Upcoming)_
-- Commands from FreeCAD's own dropdown buttons are now included as separate commands. (A reload of workbenches is needed for the layout menu)
-  These commands can be used for new panels and custom dropdown buttons. _Done_
-- When autohide is enabled for the ribbon, you have now the option to show the ribbon on hovering over the tabbar. _Done_
-- When Autohide is enabled for the ribbon, now the ribbon remains visible while clicking on a dropdown button. _Done_
-- The layout menu is updated for the combine panels and new panel tabs. These are now inline with the dropdown tab. _Done_
-  The "Add" button is now changed to "Create/Update panel" and is moved below the right list panel for a more logical order. _Done_
-- The filter functions in the layout menu have been improved _In progress_
+- Commands from FreeCAD's own dropdown buttons are now included as separate commands. (A reload of workbenches is needed for the layout menu)  
+  These commands can be used for new panels and custom dropdown buttons. _(Done)_  
+- When autohide is enabled for the ribbon, you have now the option to show the ribbon on hovering over the tabbar. _(Done)_  
+- When Autohide is enabled for the ribbon, now the ribbon remains visible while clicking on a dropdown button. _(Done)_  
+- The layout menu is updated for the combine panels and new panel tabs. These are now inline with the dropdown tab. _(Done)_  
+  The "Add" button is now changed to "Create/Update panel" and is moved below the right list widget for a more logical order. _(Done)_  
+- The filter functions in the layout menu have been improved. _(In progress)_  
+- When an update is available, this will be shown in the menu. Clicking on the update button opens the add-on manager. _(Done)_  
+- A notification is added to the menu, when you are using the develop branch. _(Done)_  
+- The "about Ribbon UI" dialog has been updated:  
+  - Text with version, branch and SHA id is added. along with a "Copy to clipboard" button. (SHA is the full commit ID of git) _(Done)_  
+  - a contributor's section is added. _(ToDo)_  
 
 ## Version v1.7.x:
 - It is now possible to set the initial position for custom panels to left or right
