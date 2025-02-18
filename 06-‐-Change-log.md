@@ -5,7 +5,7 @@
 - When Autohide is enabled for the ribbon, now the ribbon remains visible while clicking on a dropdown button. _(Done)_  
 - The layout menu is updated for the combine panels and new panel tabs. These are now inline with the dropdown tab. _(Done)_  
   The "Add" button is now changed to "Create/Update panel" and is moved below the right list widget for a more logical order. _(Done)_  
-- The filter functions in the layout menu have been improved. _(In progress)_  
+- The filter functions in the layout menu have been improved. _(Done)_  
 - When an update is available, this will be shown in the menu. Clicking on the update button opens the add-on manager. _(Done)_  
 - A notification is added to the menu, when you are using the develop branch. _(Done)_  
 - The "about Ribbon UI" dialog has been updated:  
