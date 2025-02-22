@@ -9,8 +9,8 @@
 - When an update is available, this will be shown in the menu. Clicking on the update button opens the add-on manager. _(Done)_  
 - A notification is added to the menu, when you are using the develop branch. _(Done)_  
 - The "about Ribbon UI" dialog has been updated:  
-  - Text with version, branch and commit id is added. along with a "Copy to clipboard" button. (SHA is the full commit ID of git) _(Done)_  
-  - a contributor's section is added. _(Done)_  
+  - Text with version, branch and commit id is added. along with a "Copy to clipboard" button. _(Done)_  
+  - a contributor's section is added. _(Done)_ _(Git needs to be installed)_  
 - It is now possible to set the text size for: _(Done)_ _(With one bug)_
   - Menus
   - Buttons
