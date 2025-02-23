@@ -3,7 +3,7 @@
 - Improve and expand overlay function
 - Look into adding font settings to preferences _(Done)_
 - Look for alternative for QTextEdit. (Must remain ready for user input)
-- Implement KeyboardSSH(or equivalent) module for better keyboard input detection -> Not working because of OS issues.
+- Implement KeyboardSSH(or equivalent) module for better keyboard input detection -> _Not working because of OS issues._
 - Update About form with contributors and optionally the roadmap _(Done)_
 - Look in possibility to place quick access toolbar and right toolbar above the tabbar
 
