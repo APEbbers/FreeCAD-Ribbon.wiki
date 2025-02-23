@@ -7,6 +7,8 @@
   The "Add" button is now changed to "Create/Update panel" and is moved below the right list widget for a more logical order. _(Done)_  
 - The filter functions in the layout menu have been improved. _(Done)_  
 - When an update is available, this will be shown in the menu. Clicking on the update button opens the add-on manager. _(Done)_  
+- The loading dialog for workbenches is adapted from the SearchBar. Now when you click reload, you'll see a dialog with a counter.
+  This makes it clearer, what is happening. _(Done)_
 - A notification is added to the menu, when you are using the develop branch. _(Done)_  
 - The "about Ribbon UI" dialog has been updated:  
   - Text with version, branch and commit id is added. along with a "Copy to clipboard" button. _(Done)_  
