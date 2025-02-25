@@ -5,7 +5,7 @@
 - Look for alternative for QTextEdit. (Must remain ready for user input)
 - Implement KeyboardSSH(or equivalent) module for better keyboard input detection -> _Not working because of OS issues._
 - Update About form with contributors and optionally the roadmap _(Done)_
-- Look in possibility to place quick access toolbar and right toolbar above the tabbar
+- Look in possibility to place quick access toolbar and right toolbar above the tabbar. _(Done)_ _(Is set to default with option to revert back)_
 
 ### Version 1.7.x _(current)_
 - Improve support for other stylesheets (Without manually adapt the ribbon for every possible stylesheet) _(Done)_
