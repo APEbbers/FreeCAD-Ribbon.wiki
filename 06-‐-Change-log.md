@@ -1,4 +1,6 @@
 ## Version v1.8.x: _(Upcoming)_
+- The quickaccess toolbar and right toolbar are now placed above the tabbar as standard. This results in more space for the tabbar. 
+  This design is similar to other programs with a ribbon design. It is possible to switch back to the previous arrangement in the preference menu.
 - Commands from FreeCAD's own dropdown buttons are now included as separate commands. (A reload of workbenches is needed for the layout menu)  
   These commands can be used for new panels and custom dropdown buttons. _(Done)_  
 - When autohide is enabled for the ribbon, you have now the option to show the ribbon on hovering over the tabbar. _(Done)_  
