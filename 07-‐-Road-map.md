@@ -1,6 +1,6 @@
 ## Short term
 ### Version 1.8.x
-- Improve and expand overlay function
+- Improve and expand overlay function  _(In progress)_
 - Look into adding font settings to preferences _(Done)_
 - Look for alternative for QTextEdit. (Must remain ready for user input)
 - Implement KeyboardSSH(or equivalent) module for better keyboard input detection -> _Not working because of OS issues._
