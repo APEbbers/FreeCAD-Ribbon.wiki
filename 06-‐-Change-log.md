@@ -3,17 +3,23 @@
   This results in more space for the tabbar. The titlebar is disabled, giving the Ribbon a modern look.  
   ![image](https://github.com/user-attachments/assets/b7c93bdb-e7e8-4e8b-a0b7-440e4963e411)  
   This design is similar to other programs with a ribbon design. It is possible to switch back to the previous arrangement in the preference menu.
-- Shortcut keys are now set with FreeCAD's own customize menu. For this the following Ribbon commands are added to FreeCAD:
+- Shortcut keys are now set with FreeCAD's own customize menu. This way, all shortcuts can be set in one place. 
+  For convenience, the customize button is added to the preference dropdown:  
+  ![image](https://github.com/user-attachments/assets/53350207-990b-4798-b589-a0043d09557f)  
+- Extra Ribbon commands are added to FreeCAD:  
+  ![image](https://github.com/user-attachments/assets/6bdf8810-891c-4115-97bd-f4564457f5d3)  
   - Ribbon_Menu          -> Shows the application menu (default: Alt+A)
   - Ribbon_Layout        -> Opens the Ribbon layout dialog (default: Alt+L)
   - Ribbon_Preferences   -> Opens the Ribbon preferences dialog (default: Alt+P)
   - Ribbon_Pin           -> Toggles autohide Ribbon (default Alt+T)
 - Commands from FreeCAD's own dropdown buttons are now included as separate commands. (A reload of workbenches is needed from the layout menu)  
   These commands can be used for new panels and custom dropdown buttons. _(Done)_  
+  ![image](https://github.com/user-attachments/assets/fd86e3d7-f8ef-4506-8875-640d0e0adc9d)  
 - When autohide is enabled for the ribbon, you have now the option to show the ribbon when hovering over the tabbar. _(Done)_  
 - When Autohide is enabled for the ribbon, now the ribbon remains visible while clicking on a dropdown button. _(Done)_  
 - The layout menu is updated for the combine panels and new panel tabs. These are now inline with the dropdown tab. _(Done)_  
-  The "Add" button is now changed to "Create/Update panel" and is moved below the right list widget for a more logical order. _(Done)_  
+  The "Add" button is now changed to "Create/Update panel" and is moved below the right list widget for a more logical order.   
+  ![image](https://github.com/user-attachments/assets/eb881c3d-9b24-4d4c-a1bd-810dea61a3bb)
 - The filter functions in the layout menu have been improved. _(Done)_  
 - When an update is available, this will be shown in the menu. Clicking on the update button opens the add-on manager. _(Done)_  
 - The loading dialog for workbenches is adapted from the SearchBar. Now when you click reload, you'll see a dialog with a counter.
