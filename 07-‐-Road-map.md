@@ -1,8 +1,8 @@
 ## Short term
 ### Version 1.8.x
-- Improve and expand overlay function  _(In progress)_
+- Improve and expand overlay function  _(Done)_
 - Look into adding font settings to preferences _(Done)_
-- Look for alternative for QTextEdit. (Must remain ready for user input)
+- Look for alternative for QTextEdit. (Must remain ready for user input) (_Postponed_)
 - Implement KeyboardSSH(or equivalent) module for better keyboard input detection -> _Not working because of OS issues._
 - Update About form with contributors and optionally the roadmap _(Done)_
 - Look in possibility to place quick access toolbar and right toolbar above the tabbar. _(Done)_ _(Is set to default with option to revert back)_
