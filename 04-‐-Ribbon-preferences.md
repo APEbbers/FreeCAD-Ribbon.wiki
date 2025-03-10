@@ -60,12 +60,12 @@ You can set:
   - Individual views panel
   - View panel (based on the classic FreeCAD views toolbar
   - Views panel (FreeCAD Ribbon specific design, created as a new panel) 
-- The use of a standard "Tools" panel.  
+- The use of a standard "Tools" panel. (FreeCAD Ribbon specific design, created as a new panel)   
+- You can enable overlay functions. Standard the Ribbon Overlay function is used/
 - You can enable the original overlay function of FreeCAD. However, the original overlay function has compatibility issues. Enable this on your own risk.  
   This is also the reason that the pinbutton is removed when these functions are enabled.  
   _In case there is an issue, you can restore the default overlay function by adding a file named "OVERLAY_DISABLED" (No extension) in the folder of the_   
-  _add-on._
-- The application menu has now a shortcut key. The default is "alt-A". You can change the shortcut if desired. When a shortcut is already taken, a note will show up.
+  _add-on._ 
 
 ### Ribbon commands
 <img src="https://github.com/user-attachments/assets/5f5429bc-a224-4ca4-a4ed-c4ee14805ea5" height="300">  
