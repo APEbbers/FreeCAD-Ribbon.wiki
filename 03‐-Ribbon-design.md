@@ -37,7 +37,7 @@ This is the same dialog used with the addon manager.
 This button opens the home page of this wiki in your default browser.
   
 ### The initial setup
-<img src="https://github.com/user-attachments/assets/8e5949ee-13cd-4538-bdcc-deb8b693cf3b" height="500">  
+<img src="https://github.com/user-attachments/assets/d5060138-5cc7-4bb1-be8e-45f30b4be84d" height="500">  
   
 <ins>Import/Export functions</ins>  
 On the top left you find the functions to import and export the ribbon design file. This is the file "RibbonStructure.json". There are currently 5 functions:
@@ -95,7 +95,7 @@ You can include workbenches by selecting one or more workbenches from the list o
 Select an included workbench and click on the left arrow, to exclude the workbench again.
 
 ### Combine panels
-<img src="https://github.com/user-attachments/assets/f94ae95f-70ac-417c-a49d-d9a9bb7f8e65" height="500">
+<img src="https://github.com/user-attachments/assets/99d99906-c96d-49fd-b385-51ea11bd071" height="500">  
 
 This is one of two methods to create custom panels. With this method you can create your own custom panels by combining panels. This can be useful when a workbench has a few panels with only one or two buttons.  
 Combined panels are workbench specific. It is not possible to mix panels from different workbenches into one panel.
@@ -131,7 +131,7 @@ To create dropdown button, take the following steps:
 You can remove a dropdown button, by selecting it in the top right dropdown and click on the "remove" button.
   
 ### Create new panels  
-<img src="https://github.com/user-attachments/assets/42d0a612-21db-49d1-a189-ea576f79f9ed" height="500">  
+<img src="https://github.com/user-attachments/assets/0f1ee480-7db1-4106-89d7-ca82ae71313a" height="500">  
   
 This is the second method to create a custom panel. This method is very similar to the first method. Only instead of adding panels, you can add a command from a list of commands. These panels can mix command from any workbench and can be used globally.
   
