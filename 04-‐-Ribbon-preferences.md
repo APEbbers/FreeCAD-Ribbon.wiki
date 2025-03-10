@@ -66,6 +66,16 @@ You can set:
   _In case there is an issue, you can restore the default overlay function by adding a file named "OVERLAY_DISABLED" (No extension) in the folder of the_   
   _add-on._
 - The application menu has now a shortcut key. The default is "alt-A". You can change the shortcut if desired. When a shortcut is already taken, a note will show up.
+
+### Ribbon commands
+<img src="https://github.com/user-attachments/assets/5f5429bc-a224-4ca4-a4ed-c4ee14805ea5" height="300">  
+
+The application menu, ribbon layout menu, ribbon preferences and the pin button are added as commands to FreeCAD.
+Via the customize menu of FreeCAD you can apply shortcut keys to them. The default commands and their shortcut keys are:  
+ - Ribbon_Menu          -> Shows the application menu (default: Alt+A)
+ - Ribbon_Layout        -> Opens the Ribbon layout dialog (default: Alt+L)
+ - Ribbon_Preferences   -> Opens the Ribbon preferences dialog (default: Alt+P)
+ - Ribbon_Pin           -> Toggles autohide Ribbon (default Alt+T)
   
 _Notes:_
 1. After unchecking "Use standard Tools panel", you have to remove the panel from the "New panels" tab in the layout menu.  
