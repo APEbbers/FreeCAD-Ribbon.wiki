@@ -1,5 +1,5 @@
-![image](https://github.com/user-attachments/assets/829ff67f-e162-495a-ba78-ede7c6c3c942)
-
+![image](https://github.com/user-attachments/assets/f5629976-3ed9-4b96-bd64-c70d7ad4ae76)
+  
 The ribbon exists of the following sections:
 * Ribbon tab bar
 * Ribbon panels
@@ -20,7 +20,7 @@ The panels can have small, medium and large buttons. The panels are divided in r
 
 
 <ins>The application menu</ins>  
-<img src="https://github.com/user-attachments/assets/5b59f1f8-8feb-401a-b3b5-2368eb5286a1" height="300">  
+<img src="https://github.com/user-attachments/assets/f19eb52b-fd4d-45c0-9dd8-0fc0700f4848" height="300">  
 
 The application menu contains FreeCAD's menus including workbench specific menus.
   
@@ -38,13 +38,14 @@ The quick access toolbar contains commands that are often used in every workbenc
 <ins>The right toolbar</ins>   
 The right toolbar has the following buttons:
 - The help button with FreeCAD's help menu and the additions for the Ribbon  
-  <img src="https://github.com/user-attachments/assets/64b5d06b-c500-4b6b-a03f-c6ebd2b24633">  
+  <img src="https://github.com/user-attachments/assets/0e6373c4-22a0-4d15-961c-f0a1b60a206b">  
 - The overlay button shows the buttons for the Ribbons implementation of the overlay functions  
-  <img src="https://github.com/user-attachments/assets/fe07b83f-b8c5-4032-b212-6a1fdb0630d1">  
+  <img src="https://github.com/user-attachments/assets/4e922a5e-7235-4c0a-b8e3-1b08fae608b8">  
 - The preference button with a menu that contains:
   - The button for FreeCAD's preferences
+  - The button for FreeCAD's customize dialog. (For shortcut keys and such)
   - The preference menu for the ribbon.
-  <img src="https://github.com/user-attachments/assets/d17c7cb2-2b27-4a92-bd17-67d2d19da787">  
+  <img src="https://github.com/user-attachments/assets/c72a1ef8-8967-40fb-9014-2487392480e9">  
 - a Pin button to fix the ribbon or enable autohide.
 - When the searchbar add-on is installed, the searchbar is placed here  
 
