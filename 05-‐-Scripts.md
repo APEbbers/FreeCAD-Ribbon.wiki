@@ -15,6 +15,11 @@ This macro is ment to create a starting point for your own Ribbon design. When r
 After running this script, a file called "RibbonStructure_default.json" is created. This is used by the Ribbon Design Dialog to reset the ribbon.  
 You can change the name of this file to a different name if you like.
   
+<ins>FixRibbonStructure.py</ins>  
+This script can be used to fix errors in the file "RibbonStructure.json".
+It will look for panels under workbenches that shouldn't be there and removes them.
+This cleans up the file and can help resolve issues with errors like unable to remove separators.
+
 <ins>GenerateCommandsList.py</ins>  
 With this script you can create a list of commands. The list looks as shown in the picture below.  
 <img src="https://github.com/user-attachments/assets/180723f2-697b-4f14-bc11-c743d79b605c" height="400">  
