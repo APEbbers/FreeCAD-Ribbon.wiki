@@ -26,7 +26,7 @@ Here you can set the following settings:
 1. You can currently set the tab style to Icon + Text or text only.
 1. The size for the small, medium and large buttons.
 1. Enable text for the buttons per size
-1. Set a maximum number of columns per panel. The commands that are beyond these columns, will be added to a pulldown menu:
+1. Set a maximum number of columns per panel. The commands that are beyond these columns, will be added to a pulldown menu:  
    <img src="https://github.com/user-attachments/assets/6f235534-650d-4fcc-80d9-243d59b1ab9c" height="200"> 
 1. Select a stylesheet for the ribbon. Standard is "default.qss" selected, but you can create your own stylesheet.
   
