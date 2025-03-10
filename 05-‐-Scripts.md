@@ -1,5 +1,5 @@
 Scripts are provided to help setup and customize the FreeCAD Ribbon.  
-<img src="https://github.com/user-attachments/assets/98018642-0089-41fa-8cd9-6bea45e04a5c" height="400">  
+<img src="https://github.com/user-attachments/assets/d05b2aa1-1d92-47ef-97ba-bc55cd6902d1" height="300">  
 
 The script are located in the directory "Scripts" in the folder of this add-on. For example, in windows this is:  
 _"C:\Users\<User name>\AppData\Roaming\FreeCAD\Mod\FreeCAD-Ribbon\Scripts"_  
