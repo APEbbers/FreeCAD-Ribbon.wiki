@@ -1,4 +1,7 @@
 ## Short term
+### Version 1.9.x
+- Add group function for tabs. Look into Workbench organizer add-on and MS Edge.
+
 ### Version 1.8.x
 - Improve and expand overlay function  _(Done)_
 - Look into adding font settings to preferences _(Done)_
