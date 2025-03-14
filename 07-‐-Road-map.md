@@ -2,7 +2,7 @@
 ### Version 1.9.x
 - Add group function for tabs. Look into Workbench organizer add-on and MS Edge.
 
-### Version 1.8.x
+### Version 1.8.x _(current)_
 - Improve and expand overlay function  _(Done)_
 - Look into adding font settings to preferences _(Done)_
 - Look for alternative for QTextEdit. (Must remain ready for user input) (_Postponed_)
@@ -10,7 +10,7 @@
 - Update About form with contributors and optionally the roadmap _(Done)_
 - Look in possibility to place quick access toolbar and right toolbar above the tabbar. _(Done)_ _(Is set to default with option to revert back)_
 
-### Version 1.7.x _(current)_
+### Version 1.7.x 
 - Improve support for other stylesheets (Without manually adapt the ribbon for every possible stylesheet) _(Done)_
 - Add Ribbon menu entries to global menu for MacOS _(Done)_
 - Add option for specific initial positions for custom panels _(Done)_
