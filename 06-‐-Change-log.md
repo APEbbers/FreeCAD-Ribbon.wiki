@@ -92,7 +92,7 @@ UI improvements:
 ![image](https://github.com/user-attachments/assets/11fde5a1-d54f-4be3-bfc5-124bdf93922e)
 
 
-### Version 1.5.x 
+### Version v1.5.x 
 
 - New import/export functions for:
   - Ribbon layout
@@ -116,7 +116,7 @@ UI improvements:
 - The layout- and preference menu can now be stretched and after closing the size will be remembered for the next time.
 - Several bugfixes (e.g., the help buttons didn't always open the correct page)
 
-### Version 1.4.x
+### Version v1.4.x
 
 New features and improvements:
 - MacOS is now supported (from version 1.4.16 onwards)
