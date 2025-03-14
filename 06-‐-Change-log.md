@@ -1,4 +1,4 @@
-## Version v1.8.x: _(Upcoming)_
+## Version v1.8.x:  
 - The quickaccess toolbar and right toolbar are now placed above the tabbar as standard.  
   This results in more space for the tabbar. The titlebar is disabled, giving the Ribbon a modern look.  
   ![image](https://github.com/user-attachments/assets/b7c93bdb-e7e8-4e8b-a0b7-440e4963e411)  
@@ -13,27 +13,30 @@
   - Ribbon_Preferences   -> Opens the Ribbon preferences dialog (default: Alt+P)
   - Ribbon_Pin           -> Toggles autohide Ribbon (default Alt+T)
 - Commands from FreeCAD's own dropdown buttons are now included as separate commands. (A reload of workbenches is needed from the layout menu)  
-  These commands can be used for new panels and custom dropdown buttons. _(Done)_  
+  These commands can be used for new panels and custom dropdown buttons.  
   ![image](https://github.com/user-attachments/assets/fd86e3d7-f8ef-4506-8875-640d0e0adc9d)  
-- When autohide is enabled for the ribbon, you have now the option to show the ribbon when hovering over the tabbar. _(Done)_  
-- When Autohide is enabled for the ribbon, now the ribbon remains visible while clicking on a dropdown button. _(Done)_  
-- The layout menu is updated for the combine panels and new panel tabs. These are now inline with the dropdown tab. _(Done)_  
+- When autohide is enabled for the ribbon, you have now the option to show the ribbon when hovering over the tabbar.  
+- When Autohide is enabled for the ribbon, now the ribbon remains visible while clicking on a dropdown button.  
+- The layout menu is updated for the combine panels and new panel tabs. These are now inline with the dropdown tab.  
   The "Add" button is now changed to "Create/Update panel" and is moved below the right list widget for a more logical order.   
   ![image](https://github.com/user-attachments/assets/eb881c3d-9b24-4d4c-a1bd-810dea61a3bb)
-- The filter functions in the layout menu have been improved. _(Done)_  
-- When an update is available, this will be shown in the menu. Clicking on the update button opens the add-on manager. _(Done)_  
+- The filter functions in the layout menu have been improved.  
+- When an update is available, this will be shown in the menu. Clicking on the update button opens the add-on manager.  
 - The loading dialog for workbenches is adapted from the SearchBar. Now when you click reload, you'll see a dialog with a counter.
-  This makes it clearer, what is happening. _(Done)_
-- A notification is added to the menu, when you are using the develop branch. _(Done)_  
+  This makes it clearer, what is happening.  
+- A notification is added to the menu, when you are using the develop branch.  
 - The "about Ribbon UI" dialog has been updated:  
-  - Text with version, branch and commit id is added. along with a "Copy to clipboard" button. _(Done)_  
-  - a contributor's section is added. _(Done)_ _(Git needs to be installed)_  
-- It is now possible to set the text size for: _(Done)_ _(With one bug)_
+  - Text with version, branch and commit id is added. along with a "Copy to clipboard" button.  
+  - a contributor's section is added._(Git needs to be installed)_  
+- It is now possible to set the text size for:  
   - Menus
   - Buttons
   - Tabs
   - Panels
-
+  
+<details>
+<summary>Previous versions </summary>  
+  
 ## Version v1.7.x:
 - It is now possible to set the initial position for custom panels to left or right
 - When hovering over tabs, the tabs will be highlighted similar as with buttons
@@ -51,10 +54,7 @@
 - On macOS, the ribbon setting menus are added to the menubar.
 - Font sizes are corrected. On certain screen sizes, the text was shown with the wrong font size.
 - The ribbons overlay function is improved. Now the positions of the panels remain when overlay is toggled.
-
-<details>
-<summary>Previous versions </summary>  
-
+  
 ## Version v1.6.x: 
 - It is now possible to set custom icons for:
   - Scroll buttons
