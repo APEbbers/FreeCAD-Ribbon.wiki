@@ -10,13 +10,13 @@
 - Update About form with contributors and optionally the roadmap _(Done)_
 - Look in possibility to place quick access toolbar and right toolbar above the tabbar. _(Done)_ _(Is set to default with option to revert back)_
 
+### Older versions _(Done)_
+<details>  
+
 ### Version 1.7.x 
 - Improve support for other stylesheets (Without manually adapt the ribbon for every possible stylesheet) _(Done)_
 - Add Ribbon menu entries to global menu for MacOS _(Done)_
 - Add option for specific initial positions for custom panels _(Done)_
-
-### Older versions _(Done)_
-<details>  
 
 ### Version 1.6.x 
 - Add an option to set custom icons and colors for:
