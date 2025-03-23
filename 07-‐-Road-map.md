@@ -1,6 +1,8 @@
 ## Short term
 ### Version 1.9.x
 - Add group function for tabs. Look into Workbench organizer add-on and MS Edge.
+- Introduce béta functions in build-up to version 2.0.x
+  - Reorder commands in a panel by drag
 
 ### Version 1.8.x _(current)_
 - Improve and expand overlay function  _(Done)_
