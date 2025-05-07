@@ -1,3 +1,15 @@
+## Version v1.9.x:
+- The "Save and restore" add-on is added as an option to the install of this add-on.  
+  This "Save and restore" add-on can be used to restore toolbars after disabling the ribbon  
+  ![image](https://github.com/user-attachments/assets/beb2701b-be5f-404a-a691-69e15f2dd6d4)  
+  See [https://github.com/APEbbers/SaveAndRestore](url) for more details.
+- It is now possible to set toolbars to the left, right and bottom.
+- a helpbutton is added to the preferences dialog 
+
+  
+<details>
+<summary>Previous versions </summary>  
+
 ## Version v1.8.x:  
 - The quickaccess toolbar and right toolbar are now placed above the tabbar as standard.  
   This results in more space for the tabbar. The titlebar is disabled, giving the Ribbon a modern look.  
@@ -33,9 +45,6 @@
   - Buttons
   - Tabs
   - Panels
-  
-<details>
-<summary>Previous versions </summary>  
   
 ## Version v1.7.x:
 - It is now possible to set the initial position for custom panels to left or right
