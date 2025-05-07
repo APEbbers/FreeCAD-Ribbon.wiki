@@ -1,8 +1,13 @@
 ## Short term
-### Version 1.9.x
+### Version 1.10.x
 - Add group function for tabs. Look into Workbench organizer add-on and MS Edge.
 - Introduce béta functions in build-up to version 2.0.x
   - Reorder commands in a panel by drag
+
+### Version 1.9.x
+- Add a "Save and restore" add-on as an option to the install of this add-on. 
+  This "Save and restore" add-on can be used to restore toolbars after disabling the ribbon
+- Add the possibility to set toolbars to the left, right and bottom.
 
 ### Version 1.8.x _(current)_
 - Improve and expand overlay function  _(Done)_
