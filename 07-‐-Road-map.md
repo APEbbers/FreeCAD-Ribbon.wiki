@@ -2,8 +2,8 @@
 ### Version 1.11.x
 - Add group function for tabs. Look into Workbench organizer add-on and MS Edge.
 - Add béta functions to quickaccess toolbar
-- Expand béta with:
-	- Combine panels
+- Expand béta functions with:
+    - Combine panels
     - Drag new buttons from dialog on a panel
     - Create a new panel from context menu
 
