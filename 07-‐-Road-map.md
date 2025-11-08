@@ -12,7 +12,7 @@
   - Reorder commands in a panel by drag
   - Reorder panels by drag
   - Change buttons via context menu
-  - Change panel titlw via context menu
+  - Change panel title via context menu
   - Disable panels via checkbox
 
 ### Version 1.9.x _(current)_
