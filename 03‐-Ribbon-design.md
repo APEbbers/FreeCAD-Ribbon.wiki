@@ -95,7 +95,8 @@ You can include workbenches by selecting one or more workbenches from the list o
 Select an included workbench and click on the left arrow, to exclude the workbench again.
 
 ### Combine panels
-<img src="https://github.com/user-attachments/assets/99d99906-c96d-49fd-b385-51ea11bd071" height="500">  
+<img height="500" alt="Screenshot_20251230_202328" src="https://github.com/user-attachments/assets/8b8dd4e6-6380-4628-8322-a1ac6fa8150b" />
+
 
 This is one of two methods to create custom panels. With this method you can create your own custom panels by combining panels. This can be useful when a workbench has a few panels with only one or two buttons.  
 Combined panels are workbench specific. It is not possible to mix panels from different workbenches into one panel.
