@@ -96,6 +96,9 @@
     - Set buttons on/of
   - Set tabs on/of
   - Set panels on/of
+- Add predefined layouts/styles for the ribbon like SolidEdge
+  - Find a way to create a good enough initial setup for external workbenches
+  - Design proper layouts for the internal workbenches
 - Move the wiki content to FreeCAD help
 - custom names for panels (needs investigation)
 - Change license to MIT or LGPL (After new WoW is working)
