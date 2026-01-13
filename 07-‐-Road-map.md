@@ -2,12 +2,13 @@
 ### Version 1.11.x
 - Add group function for tabs. Look into Workbench organizer add-on and MS Edge.
 - Add béta functions to quickaccess toolbar
+- Add separators to the quickaccess toolbar
 - Expand béta functions with:
     - Combine panels
     - Drag new buttons from dialog on a panel
     - Create a new panel from context menu
 
-### Version 1.10.x
+### Version 1.10.x _(current)_
 - Introduce béta functions in build-up to version 2.0.x
   - Reorder commands in a panel by drag
   - Reorder panels by drag
@@ -15,13 +16,13 @@
   - Change panel title via context menu
   - Disable panels via checkbox
 
-### Version 1.9.x _(current)_
+### Older versions _(Done)_
+<details>  
+
+### Version 1.9.x
 - Add a "Save and restore" add-on as an option to the install of this add-on. 
   This "Save and restore" add-on can be used to restore toolbars after disabling the ribbon
 - Add the possibility to set toolbars to the left, right and bottom.
-
-### Older versions _(Done)_
-<details>  
 
 ### Version 1.8.x 
 - Improve and expand overlay function  _(Done)_
